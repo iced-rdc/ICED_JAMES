@@ -1,0 +1,24 @@
+@inherits LayoutComponentBase
+<div class="site-shell">
+    <header class="site-header" id="top">
+        <a class="brand" href="/" aria-label="ICED, accueil">
+            <span class="brand-symbol"><span></span><span></span><span></span></span>
+            <span class="brand-word">ICED<span>.</span><small>ENGINEERING THE FUTURE</small></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" id="menuToggle"><span></span><span></span></button>
+        <nav class="main-nav" id="mainNav" aria-label="Navigation principale">
+            <a href="/#home">Accueil</a><a href="/#about">À propos</a><a href="/#expertise">Expertises</a><a href="/#team">Équipe</a><a href="/#contact">Contact</a>
+        </nav>
+        <a class="header-cta" href="/#contact">Parlons de votre idée <span>↗</span></a>
+    </header>
+    <main>@Body</main>
+    <footer class="site-footer">
+        <div class="footer-top container">
+            <div class="footer-brand-block"><a class="brand brand-footer" href="/"><span class="brand-symbol"><span></span><span></span><span></span></span><span class="brand-word">ICED<span>.</span><small>ENGINEERING THE FUTURE</small></span></a><p>Information, Communication, Engineering & Development. Des idées audacieuses, une ingénierie réfléchie et des solutions numériques conçues pour créer un impact durable.</p></div>
+            <div class="footer-column"><span class="footer-label">EXPLORER</span><a href="/#about">Notre identité</a><a href="/#expertise">Nos expertises</a><a href="/#team">Notre équipe</a></div>
+            <div class="footer-column"><span class="footer-label">NOUS RENCONTRER</span><span>Mulungwishi / Mission</span><span>Haut-Katanga, RDC</span><a href="https://www.google.com/maps/search/?api=1&query=Mulungwishi%20Mission%2C%20Haut-Katanga%2C%20RDC" target="_blank" rel="noopener">Voir la localisation ↗</a></div>
+            <div class="footer-note"><span class="footer-label">UNE IDÉE EN TÊTE ?</span><p>Chaque projet important commence par une conversation.</p><a class="footer-contact-link" href="/#contact">Entrons en contact <span>↗</span></a></div>
+        </div>
+        <div class="footer-bottom container"><span>© @DateTime.Now.Year ICED. Tous droits réservés.</span><span>Conçu avec intention. Développé avec passion.</span><a href="#top">Retour en haut ↑</a></div>
+    </footer>
+</div>

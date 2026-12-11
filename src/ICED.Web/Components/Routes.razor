@@ -1,0 +1,11 @@
+<Router AppAssembly="typeof(Program).Assembly">
+    <Found Context="routeData">
+        <RouteView RouteData="routeData" DefaultLayout="typeof(Layout.MainLayout)" />
+        <FocusOnNavigate RouteData="routeData" Selector="h1" />
+    </Found>
+    <NotFound>
+        <LayoutView Layout="typeof(Layout.MainLayout)">
+            <section class="not-found container section-pad"><span class="eyebrow">ERREUR 404</span><h1>Cette page s'est égarée.</h1><p>Le lien que vous avez suivi n'existe pas ou a été déplacé.</p><a class="btn btn-primary" href="/">Revenir à l'accueil <span>↗</span></a></section>
+        </LayoutView>
+    </NotFound>
+</Router>
